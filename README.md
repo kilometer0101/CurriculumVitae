@@ -1,1 +1,1 @@
-CV: click [here](cv.pdf) to download, 日本語版は[こちら](cv_jp.pdf) (updated: 2026.05.26)
+CV: click [here](cv.pdf) to download, 日本語版は[こちら](cv_jp.pdf) (updated: 2026.12.18)
